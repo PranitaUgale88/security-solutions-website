@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="./../css/product.css">
+</head>
+<body>
+    <header class="head">
+      <div class="nav">
+        <a class="navbar" href="./home.html">Home</a>
+        <a class="navbar" href="./aboutus.html">About Us</a>
+        <a class="navbar" href="./services.html">Services</a>
+        <a class="navbar" href="./blog.html">Blogs</a>
+        <a class="navbar" href="./products.html">Products</a>
+        <a class="navbar" href="./contactus.html">Contact Us</a>
+      </div>
+    </header>
+    <br>
+
+    <div class="product-container">
+        <div class="product-image">
+          <img src="./../img/product1.jpeg" alt="Product Image">
+        </div>
+        <div class="product-details" id="pd-div">
+          <h1 class="product-title">5MP PoE Bullet Camera, 3K Resolution, Built-in Mic, AI Video</h1>
+          <p class="product-description">
+            This is a high-quality product designed to meet your needs. It features durable materials, sleek design, and excellent performance.
+          </p>
+          <p class="product-price">$24.8</p>
+          <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" name="quantity" min="1" value="1">
+      <button class="add-to-cart" id="atc" onclick="calculateTotal()">Add to Cart</button>
+      <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+        </div>
+      </div>
+      <br>
+      <div class="product-container">
+        <div class="product-image">
+          <img src="./../img/product_2.jpeg" alt="Product Image">
+        </div>
+        <div class="product-details">
+          <h1 class="product-title">IFITech 720P Mini Hidden WiFi Home Security Camera</h1>
+          <p class="product-description">
+            This is a high-quality product designed to meet your needs. It features durable materials, sleek design, and excellent performance.</p>
+          <p class="product-price">$60.8</p>
+          <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" name="quantity" min="1" value="1">
+      <button class="add-to-cart" id="atc" onclick="calculateTotal()">Add to Cart</button>
+      <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+        </div>
+      </div>
+      <br>
+      <div class="product-container">
+        <div class="product-image">
+          <img src="./../img/product3.jpeg" alt="Product Image">
+        </div>
+        <div class="product-details">
+          <h1 class="product-title">Dummy, Outdoor Bullet Camera, 80 X 50 mm, Silver</h1>
+          <p class="product-description">
+            This is a high-quality product designed to meet your needs. It features durable materials, sleek design, and excellent performance.
+          </p>
+          <p class="product-price">$40.8</p>
+          <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" name="quantity" min="1" value="1">
+      <button class="add-to-cart" id="atc" onclick="calculateTotal()">Add to Cart</button>
+      <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+        </div>
+      </div>
+      <br>
+      <!--PRODUCTS-->
+      <section class="product-section88">
+        <h2 class="title88">Explore More Products</h2>
+         <br>
+        <div class="product-container88">
+
+            <!-- Product 1 -->
+            <div class="product-card88">
+                <span class="discount">20% OFF</span>
+                <img src="./../img/SpyPen.jpeg" alt="Gaming Controller">
+                <h3>Spy 1080P Hd Pen Camera Hidden</h3>
+                <p class="price">$29.99 <span class="old-price">$49.99</span></p>
+                <input type="number" id="quant" name="quantity" min="1" value="1"> 
+                <button id="prbtn" class="add-to-cart" id="atc" onclick="calTotal()">Add </button>
+                <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card88">
+                <span class="discount">25% OFF</span>
+                <img src="./../img/DDLC Mini Pocket Recorder.jpeg" alt="RGB Keyboard">
+                <h3>DDLC Mini Pocket Recorder</h3> <br>
+                <p class="price">$29.99 <span class="old-price">$39.99</span></p>
+                <input type="number" id="quant" name="quantity" min="1" value="1"> 
+                <button id="prbtn" class="add-to-cart" id="atc" onclick="calTotal()">Add </button>
+                <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card88">
+                <span class="discount">30% OFF</span>
+                <img src="./../img/KINETIKITCH_Spy_Camera_Detector.jpeg" alt="Logitech StreamCam">
+                <h3>KINETIKITCH Spy Camera Detector</h3>
+                <p class="price">$29.99 <span class="old-price">$42.99</span></p>
+                <input type="number" id="quant" name="quantity" min="1" value="1"> 
+                <button id="prbtn" class="add-to-cart" id="atc" onclick="calTotal()">Add </button>
+                <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card88">
+                <span class="discount">20% OFF</span>
+                <img src="./../img/Smoke_Alaram.jpeg" alt="Speaker System">
+                <h3>Wireless Interlinked Smoke Alaram / Fire Alaram</h3>
+                <p class="price">$39.99 <span class="old-price">$49.99</span></p>
+                <input type="number" id="quant" name="quantity" min="1" value="1"> 
+                <button id="prbtn" class="add-to-cart" id="atc" onclick="calTotal()">Add </button>
+                <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card88">
+                <img src="./../img/product5.jpeg" alt="Smart Speaker"><br><br>
+                <h3>Panoramic Wi-Fi Camera IR E227 Light Bulb</h3>
+                <p class="price">$80.99 <span class="old-price">$94.99</span></p>
+                <input type="number" id="quant" name="quantity" min="1" value="1"> 
+                <button id="prbtn" class="add-to-cart" id="atc" onclick="calTotal()">Add </button>
+                <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card88">
+                <span class="discount">15% OFF</span>
+                <img src="./../img/producy6.jpeg" alt="Ergonomic Mouse">
+                <h3>Wireless Spy Camera</h3>
+                <p class="price">$59.99 <span class="old-price">$35.99</span></p>
+                <input type="number" id="quant" name="quantity" min="1" value="1"> 
+                <button id="prbtn" class="add-to-cart" id="atc" onclick="calTotal()">Add </button>
+                <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card88">
+                <span class="discount">10% OFF</span>
+                <img src="./../img/bug_detector.jpeg" alt="Noise Canceling Headphones"><br><br>
+                <h3>Anti Spy Bug Detector </h3>
+                <p class="price">$69.99 <span class="old-price">$89.99</span></p>
+                <input type="number" id="quant" name="quantity" min="1" value="1"> 
+                <button id="prbtn" class="add-to-cart" id="atc" onclick="calTotal()">Add </button>
+                <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card88">
+                <span class="discount">25% OFF</span>
+                <img src="./../img/mimiCamera.jpeg" alt="Blue Wireless Controller">
+                <h3>Wi-Fi Mini Camera</h3>
+                <p class="price">$69.89 <span class="old-price">$49.99</span></p>
+                <input type="number" id="quant" name="quantity" min="1" value="1"> 
+                <button id="prbtn" class="add-to-cart" id="atc" onclick="calTotal()">Add </button>
+                <p class="total-amount">Total Amount: $<span id="total">0.00</span></p>
+            </div>
+
+        </div>
+    </section>
+
+
+      <script src="./../javascript/script.js"></script>
+</body>
+</html>

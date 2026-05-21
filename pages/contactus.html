@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="./../css/contactus.css">
+</head>
+<body>
+  <header class="head">
+    <br>
+    <div class="nav">
+        <a class="navbar" href="./home.html">Home</a>
+        <a class="navbar" href="./aboutus.html">About Us</a>
+        <a class="navbar" href="./services.html">Services</a>
+        <a class="navbar" href="./blog.html">Blogs</a>
+        <a class="navbar" href="./products.html">Products</a>
+        <a class="navbar" href="./contactus.html">Contact Us</a>
+    </div>
+    
+</header>
+    <section class="contact-header">
+        <h1>CONTACT US</h1>
+        <p>"Connect with us for expert advice and support.
+          Our team is always ready to assist you.
+          Drop us a message, and we’ll get back to you shortly!"</p>
+    </section>
+
+    <section class="contact-info">
+        <div class="info-card">
+          <img src="./../img/locationicon.png" alt="" height="50px" width="50px">
+            <h3>Office Location</h3>
+            <p>Sadgurunagar Near Haveli, Bhosari , Pune 41039</p>
+            <a href="https://maps.app.goo.gl/EgUYLW8ymzNzjMpK8">Direction →</a>
+        </div>
+        <div class="info-card">
+          <img src="./../img/working-hoursicon.png" alt="" height="50px" width="50px">
+            <h3>Working Hours</h3>
+            <p>Mon-Fri: 10am to 06pm<br>Sat: 10am to 03pm</p>
+        </div>
+        <div class="info-card">
+          <img src="./../img/headphones_icon.png" alt="" height="50px" width="50px">
+            <h3>Communication</h3>
+            <p>+102-3000-70000<br>piyaugale88@gmail.com</p>
+            <a href="./support.html">Support →</a>
+        </div>
+    </section>
+     <br><br><br>
+    <section class="contact-form">
+        <div class="form-container">
+            <h2>GET IN TOUCH</h2>
+            <form action="#" method="post">
+                <input type="text" id="name" placeholder="What’s your Name?" required>
+                <input type="email" id="email" placeholder="Your email" required>
+                <textarea id="message" placeholder="Message" required></textarea>
+                <button class="submitbtn" type="submit" onclick="ck(event)"><a href="#">Send Message</a></button>
+            </form>
+            
+        </div>
+        <div class="form-info">
+            <h3>Have any query?</h3>
+            <h2>CONTACT US</h2>
+            <p>Got a question or just want to say hi ?
+                Drop us a message — we’d love to chat!</p>
+            <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2305.0738483976434!2d73.85070785766804!3d18.63404444487451!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c78f0909a849%3A0x57836bd62045eb59!2s124%2F1%2F52%2C%20Sadgurunagar%2C%20Bhosari%2C%20Pimpri-Chinchwad%2C%20Maharashtra%20411039!5e0!3m2!1sen!2sin!4v1741952520723!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-left">
+            <h2>Let's talk</h2>
+            <div class="social-links">
+                <a href="#"><img src="./../img/whatsappicon.png" alt="" height="30px" width="30px"></a>
+                <a href="#"><img src="./../img/instagram.png" alt="" height="30px" width="30px"></a>
+                <a href="#"><img src="./../img/twitter.png" alt="" height="30px" width="30px"></a>
+            </div>
+            <p>© 2025. All rights reserved </p>
+        </div>
+        <div class="footer-right">
+            <p>Sadgurunagar Near Haveli, Bhosari , Pune 411039</p>
+            <p>piyaugale88@gmail.com</p>
+            <p>+ 9922 9923 97</p>
+            <p><a href="./privacy_poicy.html">Privacy Policy</a> | <a href="./terms_conditions.html">Terms & Conditions</a></p>
+        </div>
+    </footer>
+
+    <script>
+       
+        function ck(event) {
+            event.preventDefault(); 
+    
+            
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+            
+            const errorMessage = document.getElementById("error-message"); 
+    
+        
+            if (!name || !email || !message) {
+                alert("All fields are required. Please fill them out.");
+                return false;
+            }
+    
+            
+            alert("Message Sent Successfully!");
+            document.querySelector('form').reset();  
+        }
+    </script>
+    
+</body>
+</html>

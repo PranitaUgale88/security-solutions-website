@@ -1,0 +1,680 @@
+*{
+    text-decoration: none;
+    
+}
+.head{
+    text-align: center;
+}
+.nav{
+    padding: 5px;
+}
+.nav a{
+    color:#005B5C;
+    font-family: "Gill Sans", sans-serif;
+    font-size: 25px;
+    transition: color 0.2s ease-in-out;
+}
+
+.nav a:hover {
+    color:lightblue;
+}
+
+.navbar {
+    margin-left: 20px;
+}
+
+.content1{
+    display: flex;
+    
+}
+
+.heading1{
+    margin-left: 50px;
+}
+
+.heading1 h1{
+    color: #005B5C;
+    font-size: 50px;
+    font-family: "Gill Sans", sans-serif;
+}
+
+.heading1 span{
+    color: #90A4AE;
+    font-size: 50px;
+}
+
+.heading1 p{
+    color: #201E43;
+    font-family: system-ui;
+    width: 800px;
+}
+
+.head2{
+    display: flex;
+    font-size: 40px;
+    justify-content: space-between;
+    font-family: "Gill Sans", sans-serif;
+    color: #90A4AE;
+    width: 100%;
+    margin: 0px 40px;
+    line-height: 10px;
+}
+.head2Div
+{
+    width: 30%;
+}
+
+.headimg{
+    margin-top: 90px;
+    margin-left: 50px;
+    height: 400px;
+    width: 400px;
+    background-color: #90A4AE;
+    border-radius: 40%;
+    box-shadow: 10px 10px 10px black;
+}
+.headimg img{
+    height: 390px;
+    width: 390px;
+    border-radius: 40%;
+}
+
+.content2{
+    margin-top: 70px;
+    margin-left: 40px;
+    height: 250px;
+    width: 1250px;
+    border-radius: 30px;
+    background-color: #005B5C;
+}
+
+.card-container
+{
+    display:flex ;
+    margin-top: 50px;
+    background-color: #90A4AE;
+    border-radius: 30px;
+}
+.card
+{
+    width: 20%;
+    height: auto;
+    margin: 5px auto;
+    border-radius: 30px;
+    background-color: #90A4AE;
+    overflow: hidden; 
+    transition: transform 0.3s ease; 
+    cursor: pointer;
+}
+
+.card:hover {
+    background-color: #40679E;
+    transform: scale(1.1);
+}
+
+.card h1{
+    text-align: center;
+    font-family: "Gill Sans", sans-serif;
+    color: white;
+}
+.card p{
+    text-align:justify;
+    padding: 20px;
+    font-family: system-ui;
+    color: white;
+}
+
+/*content 2*/
+
+.card-container2{
+       display: flex;
+}
+
+.card1{
+    background-color: #201E43;
+    margin-top: 50px;
+    border-radius: 30px;
+    height: 500px;
+    width: 400px;
+    margin-left: 40px;
+    border-radius: 10%;
+    box-shadow: 10px 10px 10px grey;
+}
+
+.card1 video{
+    object-fit: cover;
+    border-radius: 10%;
+}
+.card2{
+    background-color: #90A4AE;
+    margin-top: 50px;
+    border-radius: 30px;
+    height: 520px;
+    width: 300px;
+    margin-left: 40px;
+    transition: transform 0.3s ease; 
+    cursor: pointer;
+}
+
+.card2:hover {
+    background-color: #40679E;
+    transform: scale(1.1);
+}
+
+.card2 h1{
+    text-align:center;
+    font-size: 30px;
+    font-family: "Gill Sans", sans-serif;
+    color: white;
+}
+
+.card2 p{
+    text-align:justify;
+    font-family: system-ui;
+    color: white;
+    padding: 20px;
+}
+
+.cardbtn{
+    background-color:#201E43;
+    border-radius: 20px;
+    margin-left: 10px;
+    height: 40px;
+}
+
+.cardbtn a{
+    padding: 30px;
+    color: white;
+}
+
+.card3{
+    background-color:white;
+    margin-top: 50px;
+    border-radius: 30px;
+    height: 500px;
+    width: 450px;
+    margin-left: 40px;
+    box-shadow: 10px 10px 10px grey;
+    overflow: hidden;
+    overflow: scroll;
+    overflow: auto;
+}
+
+.card3 h3{
+    color: #005B5C;
+    margin-left: 15px;
+    font-size: 30px;
+}
+
+.card3 p{
+    padding: 10px;
+    font-family: "Gill Sans", sans-serif;
+    margin-left: 30px;
+}
+
+/* CONTENT 3 */
+
+.content3{
+    display: flex;
+}
+
+.services{
+    display: flex;
+    margin-left: 50px;
+    font-size: 30px;
+    font-family: "Gill Sans", sans-serif;
+}
+
+.services h1{
+    color:#005B5C ;
+    width: 500px;
+}
+
+.serp{
+    font-size: 20px;
+    font-family: system-ui;
+    padding: 10px;
+}
+
+.serp a{
+    font-size: 20px;
+    margin-top: 20px;
+    font-family: system-ui;
+    color: blue;
+}
+
+/* CONTENT 4 */
+
+.content4{
+    display: flex;
+}
+
+.content4img{
+    margin-top: 50px;
+    margin-left: 50px;
+    height: 350px;
+    width: 300px;
+    background-color: #7D7D7D;
+    border-radius: 40%;
+    box-shadow: 10px 10px 10px #B7C9F2;
+}
+
+.content4img h3{
+    text-align: center;
+    font-size: 30px;
+    font-family: "Gill Sans", sans-serif;
+    color: white;
+}
+
+.content4img p{
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+    font-family: "Gill Sans", sans-serif;
+    color: white;
+}
+
+.content4img button{
+          background-color: #201E43;
+          border-radius: 10px;
+          height: 30px;
+}
+
+.content4img a{
+    color: white;
+    padding: 10px;
+}
+
+.content4-2div{
+    display:flex;
+    margin-left: 30px;
+    padding: 20px;
+}
+
+.div2{
+    width: 300px;
+    margin-top: 90px;
+    margin-left: 90px;
+    text-align: center;
+}
+
+.div2 h2{
+    font-family: "Gill Sans", sans-serif;
+    color: #005B5C;
+}
+
+.div2 p{
+    font-family: "Gill Sans", sans-serif;
+}
+
+
+.content5{
+    display: flex;
+    background-color: #B7C9F2;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px grey;
+}
+
+.monitor{
+    width: 500px;
+    margin-left: 50px;
+}
+
+.monitor h1{
+    font-size: 50px;
+    font-family: "Gill Sans", sans-serif;
+    color: white;
+}
+.monitor p{
+    font-family: system-ui;
+    color:#201E43;
+    font-size:20px ;
+}
+
+.monitor button{
+    height: 30px;
+    background-color: #201E43;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.monitor a {
+    color: white;
+    padding: 10px;
+}
+
+.monitimage{
+    margin-left: 400px;
+}
+
+.content6{
+    text-align: center;
+}
+
+.content-6 h1{
+    font-size: 50px;
+    color: #005B5C;
+    font-family: "Gill Sans", sans-serif;
+}
+
+.content-6 p{
+    margin-left: 250px;
+    margin-right: 250px;
+    font-family: system-ui;
+    font-size: 20px;
+}
+/*exxxxxxxxxxxxxxxxxxxx*/
+
+.container001 {
+    display: flex;
+    justify-content: center; /* Center the panels horizontally */
+    align-items: center;     /* Center the panels vertically */
+    gap: 20px;             /* Space between the panels */
+    padding: 20px;
+  }
+  
+  .panel {
+    width: 250px;           /* Adjust as needed */
+    border: 1px solid #ccc; /* Optional border */
+    padding: 20px;
+    text-align: center;      /* Center the content */
+  }
+
+  .panel h2{
+    color: #005B5C;
+    font-family: system-ui;
+  }
+
+  .panel p{
+    font-family: system-ui;
+  }
+  
+  .icon {
+    width: 80px;            /* Adjust icon size */
+    height: 80px;           /* Adjust icon size */
+    margin: 0 auto 10px;   /* Center the icon and add space below */
+  }
+  
+  .icon img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  h2 {
+    margin-bottom: 10px;
+  }
+
+  /*revieww*/
+
+.review{
+    display: flex;
+}
+
+.rewhead{
+    width: 1000px;
+}
+.rewhead h1{
+     font-size: 40px;
+     margin-left: 50px;
+     font-family: "Gill Sans", sans-serif;
+     color: #005B5C;
+}
+
+.rewparagraph{
+    margin-left: 50px;
+    font-size: 18px;
+    font-family: system-ui;
+    padding: 20px;
+}
+
+.rewparagraph a{
+    color:#40679E;
+}
+
+.reviewimg{
+    justify-content: center;
+}
+
+.imgdiv{
+    background-color: #104142;
+    height: 350px;
+    width: 900px;
+    border-radius: 20px;
+    margin-left: 250px;
+    margin-top: 30px;
+    display: flex;
+}
+
+.reimg1 img{
+    border-radius: 20px;
+}
+
+.rew1img1{
+    margin-left: 40px;
+    margin-top: 20px;
+}
+
+.rew1img2{
+    margin-left: 350px;
+    margin-bottom: 20px;
+}
+
+.rewdiv2 h2{
+    color: white;
+    font-family: Georgia, serif;
+    margin-left: 40px;
+}
+
+.rewdiv2 p{
+    padding-left: 40px;
+    padding-right: 20px;
+    color: white;
+    font-family: system-ui;
+}
+
+.security-sol1{
+    background-color:#90A4AE;
+    border-radius: 10px;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 10px 10px 10px grey;
+
+}
+
+.security-sol1 h1{
+    font-size: 40px;
+    font-family: system-ui;
+    color:white;
+}
+
+.security-sol1 p{
+    padding-left: 50px;
+    padding-right: 50px;
+    font-size: 20px;
+    font-family: sans-serif;
+    color: #201E43;
+}
+
+.security-sol1 button{
+    height:30px;
+    background-color: #201E43;
+    border-radius: 10px;
+}
+
+.security-sol1 a{
+    color: white;
+    padding: 20px;
+}
+
+.lastdiv{
+    justify-content: center;
+}
+
+.lastdiv h1{
+    text-align: center;
+    font-size: 40px;
+    font-family: system-ui;
+    color: #005B5C;
+}
+
+.lastdiv p{
+    text-align: center;
+    padding-left: 99px;
+    padding-right: 70px;
+    font-size: 20px;
+    font-family: sans-serif;
+    color: #201E43;
+}
+
+.lastdiv button{
+    margin-left: 600px;
+    height: 40px;
+    width: 150px;
+    background-color: #201E43;
+    border-radius: 20px;
+}
+
+.lastdiv a{
+    color: white;
+    padding: 10px;
+}
+
+.foot1{
+    display: flex;
+    background-color: #90A4AE;
+}
+
+.letter{
+    width: 700px;
+}
+
+.letter h1{
+    margin-left: 40px;
+    margin-top: 40px;
+    font-size: 40px;
+    font-family: system-ui;
+    color: white;
+}
+
+.letter p{
+    margin-left: 40px;
+    font-family: system-ui;
+    color: white;
+}
+
+.letter label{
+    font-size: 20px;
+    margin-left: 45px;
+    font-family: system-ui;
+    color: white;
+}
+
+.letter input{
+    background-color: #90A4AE;
+}
+
+.letter button{
+    background-color: #90A4AE;
+    border-radius: 10px;
+}
+
+.letter a{
+    color: white;
+    font-family: system-ui;
+    padding: 20px;
+}
+
+.foottimg{
+    margin-left: 150px;
+}
+
+.details{
+    background-color:#90A4AE;
+    height: 600px;
+}
+
+.coontacts{
+    display: flex;
+    padding: 50px;
+    justify-content: center;
+    height: 190px;   
+}
+.cont1{
+    width: 400px;
+}
+
+.cont1 p{
+    padding: 10px;
+    color: white;
+    font-family: system-ui;
+}
+
+.cont2{
+    width: 200px;
+}
+
+.cont2 h3{
+     font-family: system-ui;
+     color: white;
+     font-size: 20px;
+     margin-left: 20px;
+}
+
+.cont2 a{
+    font-family: system-ui;
+    color: white;
+    font-size: 15px;
+    margin-left: 20px;
+}
+
+.cont3{
+    width: 200px;
+}
+
+.cont3 h3{
+    font-family: system-ui;
+    color: white;
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.cont3 a{
+   font-family: system-ui;
+   color: white;
+   font-size: 15px;
+   margin-left: 20px;
+}
+
+.cont4{
+    width: 400px;
+}
+
+.cont4 h3{
+    font-family: system-ui;
+    color: white;
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.cont4 p{
+    font-family: system-ui;
+    color: white;
+    font-size: 15px;
+    margin-left: 20px;
+}
+
+.cont4 button{
+    margin-left: 20px;
+    height: 25px;
+    border-radius: 10%;
+    background-color:#201E43;
+}
+
+.cont4 a{
+   color: white;
+   padding: 10px;
+}
+
+
+
+

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support</title>
+</head>
+<style>
+   
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+    background: #f0f5ff; 
+    color: #333;
+    line-height: 1.6;
+}
+
+/*  Header  */
+.header {
+    background: #1C2E4A;  
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.support-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+
+.form-section, .faq-section {
+    width: 48%;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    background: #1C2E4A;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #1C2E4A;
+}
+
+
+.faq-section h2 {
+    color: #1C2E4A;
+}
+
+.faq h3 {
+    font-size: 20px;
+    color: #1C2E4A;
+    margin: 15px 0 5px;
+}
+
+.faq p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+
+
+.cta {
+    text-align: center;
+    padding: 40px;
+    background: #1C2E4A;
+    color: #fff;
+    margin: 40px 0;
+    border-radius: 8px;
+}
+
+.cta h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.cta a {
+    color: #ffd700;
+    text-decoration: none;
+}
+
+/* ====== Footer ====== */
+.footer {
+    background: #1C2E4A;   
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+
+@media screen and (max-width: 768px) {
+    .support-container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .form-section, .faq-section {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .header nav ul li {
+        display: block;
+        text-align: center;
+        margin: 10px 0;
+    }
+}
+
+</style>
+<body>
+
+<header class="header">
+    <h1>Support</h1>
+    <p>We're here to help you with any questions or issues you may have.</p>
+</header>
+
+<section class="support-container">
+
+
+    <div class="form-section">
+        <h2>Contact Support</h2>
+        <form action="#" method="post">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Describe your issue" required></textarea>
+
+            <button type="submit" onclick="sendMessage(event)">Submit</button>
+        </form>
+    </div>
+
+    
+    <div class="faq-section">
+        <h2>Frequently Asked Questions (FAQs)</h2>
+
+        <div class="faq">
+            <h3>How can I reset my password?</h3>
+            <p>Click on the "Forgot Password" link on the login page and follow the instructions.</p>
+        </div>
+
+        <div class="faq">
+            <h3>How do I contact customer support?</h3>
+            <p>You can fill out the contact form or email us at <a href="mailto:support@securityservices.com">support@securityservices.com</a>.</p>
+        </div>
+
+        <div class="faq">
+            <h3>What services do you offer?</h3>
+            <p>We provide a range of security services, including CCTV installation, monitoring, and maintenance.</p>
+        </div>
+    </div>
+
+</section>
+
+
+<section class="cta">
+    <h2>Need Immediate Assistance?</h2>
+    <p>Contact our support team directly by phone or email for urgent queries.</p>
+    <p><strong>Phone:</strong> +102-3000-70000</p>
+    <p><strong>Email:</strong> <a href="mailto:support@securityservices.com">support@securityservices.com</a></p>
+</section>
+
+<footer class="footer">
+    <p>© 2025 Professional Security Services. All rights reserved.</p>
+</footer>
+
+<script>
+    
+    function sendMessage(event) {
+        event.preventDefault();
+        
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+        
+        if (!name || !email || !message) {
+            alert("All fields are required. Please fill them out.");
+            return false;
+        }
+
+        alert("Your message has been sent successfully!");
+        document.querySelector('form').reset();
+    }
+</script>
+
+</body>
+</html>

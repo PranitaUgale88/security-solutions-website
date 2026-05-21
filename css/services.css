@@ -1,0 +1,253 @@
+*{
+    text-decoration: none;
+    padding: 0%;
+    margin: 0px;
+}
+
+.head{
+    text-align: center;
+}
+.nav{
+    padding: 5px;
+}
+.nav a{
+    color:#005B5C;
+    font-family: "Gill Sans", sans-serif;
+    font-size: 25px;
+    transition: color 0.2s ease-in-out;
+}
+
+.nav a:hover {
+    color:lightblue;
+}
+
+.navbar {
+    margin-left: 20px;
+}
+
+.content1{
+    background-color:aliceblue;
+}
+.title{
+    text-align: center;
+    font-size: 45px;
+    padding: 20px;
+    font-family: sans-serif;
+    color:#153A50;
+}
+
+.title h1{
+  text-decoration: underline;
+}
+
+/* PARAGRAPH */
+
+.paragraph1{
+    font-family: system-ui;
+    font-size: 20px;
+    margin-left: 60px;
+    margin-right: 60px;
+    text-align: center;
+    color:#153A50;
+ 
+    border-radius: 20px;
+}
+
+/* cards */
+
+.contentofcards{
+    background-color:white;
+}
+
+.container001 {
+    display: flex;
+    justify-content: center; /* Center the panels horizontally */
+    align-items: center;     /* Center the panels vertically */
+    gap: 20px;             /* Space between the panels */
+    padding: 20px;
+  }
+  
+  .panel {
+    border-radius: 20px;
+    background-color: white;
+    width: 250px;           /* Adjust as needed */
+    border: 1px solid black; /* Optional border */
+    padding: 20px;
+    text-align: center;      /* Center the content */
+    overflow: hidden; 
+    transition: transform 0.3s ease; 
+    cursor: pointer;
+  }
+
+.panel:hover {
+    background-color:aliceblue;
+    transform: scale(1.1);
+}
+
+  .panel h2{
+    color: #005B5C;
+    font-family: system-ui;
+  }
+
+  .panel p{
+    font-family: system-ui;
+  }
+  
+  .icon {
+    width: 80px;            /* Adjust icon size */
+    height: 80px;           /* Adjust icon size */
+    margin: 0 auto 10px;   /* Center the icon and add space below */
+  }
+  
+  .icon img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  h2 {
+    margin-bottom: 10px;
+  }
+
+  /* SOLUTIONS*/
+
+.solutions1 h1{
+        font-size: 65px;
+        text-align: center;
+        font-family: sans-serif;
+        color: #153A50;
+        background-color: aliceblue;
+}
+
+/* SECTION HOME */
+
+.homesolutions{
+  display: flex;
+}
+.home h1{
+  text-align: center;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 35px;
+  color: #005B5C;
+}
+
+.home1{
+  margin-left: 60px;
+  font-family: system-ui;
+  font-size: 20px;
+  width: 600px;
+}
+
+.home1 ul{
+     margin-left: 50px;
+}
+
+.home2{
+  margin-left: 70px;
+  margin-right: 15px;
+  font-family: system-ui;
+  font-size: 20px;
+}
+
+.home2 ul{
+     margin-left: 50px;
+}
+
+.work1 h1{
+  text-align: center;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 35px;
+  color: #005B5C;
+}
+
+.work1{
+  margin-left: 60px;
+  font-family: system-ui;
+  font-size: 20px;
+  width: 600px;
+}
+
+.work1 ul{
+     margin-left: 50px;
+}
+
+.work2{
+  margin-left: 100px;
+  margin-right: 10px;
+  font-family: system-ui;
+  font-size: 20px;
+}
+
+.work2 ul{
+     margin-left: 50px;
+}
+
+
+.easy{
+  background-color: lightseagreen;
+  height: 30px;
+}
+/* lastsection */
+
+
+.services-container88 {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 10px;
+}
+
+.titeh2 {
+  color: #2c2c2c;
+  font-size: 50px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.titlep {
+  color: #666;
+  line-height: 1.6;
+  font-size: 25px;
+}
+
+.services-grid88 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.services-grid88 img{
+  margin-left: 130px;
+}
+
+.service-card88 h2{
+  text-align: center;
+  font-family: system-ui;
+  font-size: 30px;
+
+}
+
+.service-card88 p{
+  font-size: 20px;
+  font-family: system-ui;
+}
+
+.service-card88 {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px lightseagreen;;
+  padding: 30px;
+  transition: transform 0.3s ease;
+}
+
+.service-card88:hover {
+  transform: translateY(-10px);
+}
+
+
+@media (max-width: 768px) {
+  .services-grid88 {
+      grid-template-columns: 1fr;
+  }
+}
+
+
+

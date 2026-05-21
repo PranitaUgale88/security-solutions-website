@@ -1,0 +1,243 @@
+*{
+    text-decoration: none;
+    padding: 0%;
+    margin: 0px;
+}
+
+.head{
+    text-align: center;
+}
+.nav{
+    padding: 5px;
+}
+.nav a{
+    color:#005B5C;
+    font-family: "Gill Sans", sans-serif;
+    font-size: 25px;
+    transition: color 0.2s ease-in-out;
+}
+
+.nav a:hover {
+    color:lightblue;
+}
+
+.navbar {
+    margin-left: 20px;
+}
+
+/*CONTENT 1 */
+
+.content{
+    height: 300px;
+    background-image: url("./../img/servicesbg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.content h1{
+    font-size: 40px;
+    margin-top: 30px;
+    margin-left: 30px;
+    font-family: system-ui;
+    text-align: center;
+    color: lightseagreen;
+}
+
+.content p{
+    margin-left: 80px;
+    padding-right: 100px;
+    font-size: 23px ;
+    font-family: system-ui;
+    text-align: center;
+}
+
+.content span{
+    color: gray;
+}
+
+/*CONTENT 2 */
+
+
+.content2{
+    display: flex;
+}
+
+.content21 h1{
+    font-size: 40px;
+    font-family: SYSTEM-UI;
+    margin-left: 30px;
+    width: 800px;
+    color: lightseagreen;
+    border-radius: 20px;
+}
+
+.content21 p{
+    font-size: 25px;
+    margin-left: 30px;
+    font-family: system-ui;
+}
+
+.content21 li{
+    font-size: 20px;
+    margin-left: 30px ;
+    padding: 15px;
+    font-family: system-ui;
+}
+
+.content21 b{
+    color:#005B5C;
+    text-decoration: underline;
+}
+
+.content211{
+    margin-top: 90px;
+    margin-left: 50px;
+    height: 400px;
+    width: 400px;
+    background-color: #90A4AE;
+    border-radius: 10% 50% 10% / 50% 10% 50% 10%;
+    box-shadow: 10px 10px 10px black;
+}
+
+.images {
+    background-size: cover; /* Use 'cover' for full coverage */
+    box-shadow: 0 4px 8px rgba(144, 164, 174, 0.7); /* Correct box-shadow syntax */
+    animation: slider 5s linear infinite; /* Animation works fine */
+    height: 500px; /* Ensure the container has height */
+    width: 100%; /* Ensure full width */
+    margin-right: 50px;
+    border-radius: 50px;
+}
+
+
+@keyframes slider{
+    0%{ background-image: url("./../img/blogimg4.jpeg");}
+    40%{ background-image: url("./../img/blogimg3.jpeg");}
+    800%{ background-image: url("./../img/blogimg2.jpeg");}
+    100%{ background-image: url("./../img/blogimg1.jpeg");}
+}
+
+/*CONTENT 3 */
+
+.content3 h1{
+    text-align: center;
+    font-size: 50px;
+    font-family: system-ui;
+    color:#005B5C;
+    text-decoration:underline;
+}
+
+.content3 p{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 25px;
+}
+
+/*CONTENT 4 */
+
+.types{
+    display: flex;
+}
+
+.content4-1{
+    width: 800px;
+}
+
+.content4-1 h1{
+    font-size: 50px;
+    margin-left: 50px;
+    font-family: system-ui;
+}
+
+.content4-1 p{
+    margin-left: 50px;
+    font-size: 20px;
+    font-family: system-ui;
+}
+
+.content4-1 img{
+    padding: 20px;
+}
+
+.content4-2 h1{
+    font-size: 50px;
+    margin-left: 300px;
+    font-family: system-ui;
+}
+
+.content4-2 p{
+    margin-left: 50px;
+    font-size: 20px;
+    font-family: system-ui;
+    margin-right: 50px;
+}
+
+.types img{
+    padding: 20px;
+    margin-left: 50px;
+}
+
+/*CONTENT 5 */
+
+.title{
+    text-align: center;
+    font-size: 50px;
+    font-family: system-ui;
+    color: #005B5C;
+}
+
+.titlep{
+    font-size: 20px;
+    line-height: 1.6;
+}
+.services-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: black;
+}
+
+p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 8px black;
+    padding: 30px;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.service-card img {
+     margin-left: 130px;
+}
+.service-card h3{
+    text-align: center;
+    font-family: system-ui;
+}
+
+.service-card p{
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+

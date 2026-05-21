@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Login Page</title>
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h1> Welcome To Professional Security Services</h1>
+    <a class="accrt" href="./pages/createac.html"><h4 class="accrt">Click Here To Create Account</h4></a>
+
+    <form onsubmit="return validateLogin(event)">
+    <input type="text" class="input-field" id="username" placeholder="🔑 Username" required>
+    <input type="password" class="input-field" id="password" placeholder="🔒 Password" required>
+    <input type="email" class="input-field" id="email" placeholder="📧 email" required>
+
+    <div class="checkbox-container">
+        <label><input type="checkbox"> Remember me</label>
+        <a href="#">Forgot Password?</a>
+    </div>
+
+    <button type="submit" class="login-btn">LOGIN</button>
+        <div id="error-message" class="error"></div>
+</form>
+</div>
+
+<script>
+    
+    function validateLogin(event) {
+        event.preventDefault();  
+
+        const username = document.getElementById("username").value.trim();
+        const password = document.getElementById("password").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const errorMessage = document.getElementById("error-message");
+
+       
+        const validUsername = "piya";
+        const validPassword = "piya@123";
+        const validEmail = "pranitaugale05@gmail.com";
+
+        
+        if (!username || !password || !email) {
+            errorMessage.textContent = "All fields are required. Please fill them out.";
+            return false; 
+        }
+
+        if (username === validUsername && password === validPassword && email === validEmail) {
+            alert("Login successful! Redirecting to home page...");
+            window.location.href = "./pages/home.html"; 
+        } else {
+            errorMessage.textContent = " Invalid username, password, or email. Please try again.";
+        }
+    }
+ 
+    </script>
+</body>
+</html>

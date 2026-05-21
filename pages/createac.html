@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Login Page</title>
+    <link rel="stylesheet" href="./../css/create.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h1> Welcome To Professional Security Services</h1>
+
+    <form onsubmit="return validateLogin(event)">
+    <input type="text" class="input-field" id="username" placeholder="🔑 Username" required>
+    <input type="password" class="input-field" id="password" placeholder="🔒 Password" required>
+    <input type="email" class="input-field" id="email" placeholder="📧 email" required>
+
+    <div class="checkbox-container">
+        <label><input type="checkbox"> Remember me</label>
+        <a href="#">Forgot Password?</a>
+    </div>
+    <h5 class="pp">By Signing up you agree to our <a href="./privacy_poicy.html">Privacy Policy</a></h5>
+    <button onclick="ck()" type="submit" class="login-btn"><a href="./home.html">Create Account</a></button>
+        <div id="error-message" class="error"></div>
+</form>
+</div>
+
+<script>
+    function ck(){
+        alert("Account Created !!!");
+    }
+</script>
+
+</body>
+</html>
